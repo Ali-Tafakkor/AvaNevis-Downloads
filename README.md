@@ -1,6 +1,6 @@
 # آوانویس | AvaNevis
 
-[**دانلود نصب‌کنندهٔ آوانویس ۱٫۵٫۰ برای ویندوز ۶۴بیتی**](https://github.com/Ali-Tafakkor/AvaNevis-Downloads/releases/download/v1.5.0/AvaNevis-1.5.0-Windows-x64-Setup.exe)
+[**دانلود آخرین نسخهٔ پایدار آوانویس برای ویندوز ۶۴بیتی**](https://github.com/Ali-Tafakkor/AvaNevis-Downloads/releases/latest)
 
 آوانویس فایل‌های صوتی و ویدیویی فارسی را روی رایانه به متن تبدیل می‌کند. بعد از نصب یک مدل، تبدیل آفلاین انجام می‌شود. نصب‌کننده برای ویندوز ۱۰ و ۱۱ نسخهٔ ۶۴بیتی است.
 
